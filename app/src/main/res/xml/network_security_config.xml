@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Todo el tráfico debe ser https, salvo el streaming de ahorro de datos, que el proveedor solo ofrece por http. -->
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">162.244.80.106</domain>
+    </domain-config>
+</network-security-config>
